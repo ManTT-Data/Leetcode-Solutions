@@ -16,6 +16,7 @@ Kho lưu trữ lời giải các bài tập LeetCode được cài đặt bằng
 | 22 | [Generate Parentheses](https://leetcode.com/problems/generate-parentheses/) | String, Backtracking | Medium | [Go](String/0022_generate_parentheses.go) | [Test](String/0022_generate_parentheses_test.go) |
 | 31 | [Next Permutation](https://leetcode.com/problems/next-permutation/) | Array, Two Pointers | Medium | [Go](TwoPointer/0031_next_permutation.go) | [Test](TwoPointer/0031_next_permutation_test.go) |
 | 33 | [Search in Rotated Sorted Array](https://leetcode.com/problems/search-in-rotated-sorted-array/) | Array, Binary Search | Medium | [Go](BinarySearch/0033_search_in_rotated_sorted_array.go) | [Test](BinarySearch/0033_search_in_rotated_sorted_array_test.go) |
+| 49 | [Group Anagrams](https://leetcode.com/problems/group-anagrams/) | Array, Hash Table, String, Sorting | Medium | [Go](String/0049_group_anagrams.go) | [Test](String/0049_group_anagrams_test.go) |
 | 53 | [Maximum Subarray](https://leetcode.com/problems/maximum-subarray/) | Array, Divide and Conquer, Dynamic Programming | Medium | [Go](DynamicProgramming/0053_maximum_subarray.go) | [Test](DynamicProgramming/0053_maximum_subarray_test.go) |
 | 54 | [Spiral Matrix](https://leetcode.com/problems/spiral-matrix/) | Array, Matrix, Simulation | Medium | [Go](Array/0054_spiral_matrix.go) | [Test](Array/0054_spiral_matrix_test.go) |
 | 55 | [Jump Game](https://leetcode.com/problems/jump-game/) | Array, Dynamic Programming, Greedy | Medium | [Go](Greedy/0055_jump_game.go) | [Test](Greedy/0055_jump_game_test.go) |
