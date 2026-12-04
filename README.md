@@ -25,6 +25,7 @@ Kho lưu trữ lời giải các bài tập LeetCode được cài đặt bằng
 | 54 | [Spiral Matrix](https://leetcode.com/problems/spiral-matrix/) | Array, Matrix, Simulation | Medium | [Go](Array/0054_spiral_matrix.go) | [Test](Array/0054_spiral_matrix_test.go) |
 | 55 | [Jump Game](https://leetcode.com/problems/jump-game/) | Array, Dynamic Programming, Greedy | Medium | [Go](Greedy/0055_jump_game.go) | [Test](Greedy/0055_jump_game_test.go) |
 | 56 | [Merge Intervals](https://leetcode.com/problems/merge-intervals/) | Array, Sorting | Medium | [Go](Array/0056_merge_intervals.go) | [Test](Array/0056_merge_intervals_test.go) |
+| 62 | [Unique Paths](https://leetcode.com/problems/unique-paths/) | Math, Dynamic Programming, Combinatorics | Medium | [Go](DynamicProgramming/0062_unique_paths.go) | [Test](DynamicProgramming/0062_unique_paths_test.go) |
 | 70 | [Climbing Stairs](https://leetcode.com/problems/climbing-stairs/) | Dynamic Programming, Math | Easy | [Go](DynamicProgramming/0070_climbing_stairs.go) | [Test](DynamicProgramming/0070_climbing_stairs_test.go) |
 | 74 | [Search a 2D Matrix](https://leetcode.com/problems/search-a-2d-matrix/) | Array, Binary Search, Matrix | Medium | [Go](BinarySearch/0074_search_a_2d_matrix.go) | [Test](BinarySearch/0074_search_a_2d_matrix_test.go) |
 | 75 | [Sort Colors](https://leetcode.com/problems/sort-colors/) | Array, Two Pointers, Sorting | Medium | [Go](TwoPointer/0075_sort_colors.go) | [Test](TwoPointer/0075_sort_colors_test.go) |
